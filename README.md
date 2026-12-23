@@ -58,3 +58,24 @@ scrollToElement(elem, {
 ## LICENSE
 
 MIT
+
+## Modules and types
+
+CommonJS and ES modules both use the same function. TypeScript declarations
+are included. A missing element returns undefined. For a bare numeric ID
+such as #123-item you can pass the string directly. Use CSS.escape for
+special characters in compound selectors.
+
+```js
+import scrollToElement from 'scroll-to-element';
+
+scrollToElement('#123-item', { align: 'middle' })?.once('end', () => {
+  console.log('Scroll complete');
+});
+```
+
+## Development
+
+Run `npm ci` and `npm test` with Node 22 or newer.
+Run `npm run test:browser` with Google Chrome installed to test the standalone
+browser bundle. Running `npm pack` rebuilds `build/scrollToElement.js`.
