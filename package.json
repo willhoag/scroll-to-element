@@ -31,8 +31,8 @@
     "url": "https://github.com/willhoag/scroll-to-element.git"
   },
   "devDependencies": {
-    "esbuild": "0.28.1",
-    "playwright-core": "1.66.0"
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
   },
   "module": "index.mjs",
   "types": "index.d.ts"
